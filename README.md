@@ -1,5 +1,6 @@
 # esportsdb
 
+[![Test](https://github.com/ngshiheng/esportsdb/actions/workflows/test.yml/badge.svg)](https://github.com/ngshiheng/esportsdb/actions/workflows/test.yml)
 [![Scrape (fast)](https://github.com/ngshiheng/esportsdb/actions/workflows/scrape-fast.yml/badge.svg)](https://github.com/ngshiheng/esportsdb/actions/workflows/scrape-fast.yml)
 [![Scrape (slow)](https://github.com/ngshiheng/esportsdb/actions/workflows/scrape-slow.yml/badge.svg)](https://github.com/ngshiheng/esportsdb/actions/workflows/scrape-slow.yml)
 [![Scrape (history)](https://github.com/ngshiheng/esportsdb/actions/workflows/scrape-history.yml/badge.svg)](https://github.com/ngshiheng/esportsdb/actions/workflows/scrape-history.yml)
